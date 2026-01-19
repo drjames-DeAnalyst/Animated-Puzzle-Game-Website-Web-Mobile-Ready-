@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>James Bricks</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="score">👑 <span id="score">0</span></div>
+  <div class="level">Level <span id="level">1</span></div>
+  <button id="settingsBtn">⚙</button>
+</div>
+
+<canvas id="gameCanvas" width="360" height="360"></canvas>
+
+<div class="power-ups">
+  <button onclick="useBomb()">💣 Bomb</button>
+  <button onclick="useLine()">📏 Line</button>
+</div>
+
+<div class="controls">
+  <button onclick="restartGame()">🔄 Replay</button>
+  <button onclick="goHome()">🏠 Home</button>
+</div>
+
+<div id="settingsModal" class="modal">
+  <div class="modal-content">
+    <h2>Settings</h2>
+    <button onclick="toggleSound()">🔊 Sound</button>
+    <button onclick="closeSettings()">❌ Close</button>
+  </div>
+</div>
+
+<script src="storage.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
